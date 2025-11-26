@@ -1,7 +1,6 @@
 public class Main {
     public static void main(String[] args) {
 
-        // Array of AnimalBehavior
         AnimalBehavior[] behaviors = {
                 new Dog("Rex"),
                 new Pigeon("Blue"),
@@ -13,7 +12,6 @@ public class Main {
             b.sleep();
         }
 
-        // Array of Animals (for move() and getName())
         Animal[] animals = {
                 new Dog("Rex"),
                 new Pigeon("Blue"),
@@ -22,7 +20,7 @@ public class Main {
 
         System.out.println("\n=== Calling move() on each Animal ===");
         for (Animal a : animals) {
-            // All animals implement AnimalMove
+
             ((AnimalMove) a).move();
         }
 
